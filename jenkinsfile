@@ -1,0 +1,21 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('building the software') {
+            steps {
+                echo 'building........'
+            }
+        }
+         stage('testing') {
+            steps {
+                echo 'testing......testing....testing'
+            }
+        }
+         stage('deploy software') {
+            steps {
+                echo 'deploying....deploying........'
+            }
+        }
+    }
+}
